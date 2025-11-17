@@ -1,0 +1,12 @@
+{
+    "success": true,
+    "message": "Block mined successfully",
+    "block": {
+        "index": 1,
+        "previousHash": "917d56cbcef7a3b25f2d2cd0805daa4524b02424df9fd38cf80d923543558729",
+        "timestamp": 1763351303077,
+        "data": "Demonstration Block 1",
+        "nonce": 16207,
+        "hash": "0000478a906b54f901798ae7b20b0c2cb6d4fb5734bb304a9e7c0b4d03e8e422"
+    }
+}

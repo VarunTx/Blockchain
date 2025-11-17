@@ -1,0 +1,14 @@
+{
+    "success": true,
+    "name": "NaiveChain",
+    "version": "1.0.0",
+    "chainLength": 1,
+    "httpPort": "3001",
+    "p2pPort": "6001",
+    "endpoints": {
+        "GET /blocks": "Get all blocks in the chain",
+        "POST /mineBlock": "Mine a new block (requires data in body)",
+        "POST /addPeer": "Add a new peer (requires peerUrl in body)",
+        "GET /peers": "Get list of connected peers"
+    }
+}

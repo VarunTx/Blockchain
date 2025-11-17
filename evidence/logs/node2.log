@@ -1,0 +1,34 @@
+==================================================
+NaiveChain Node Starting...
+==================================================
+HTTP Port: 3002
+P2P Port: 6002
+Initial Peers: None
+==================================================
+Blockchain initialized with genesis block
+P2P Server listening on port 6002
+
+Initial Chain Status:
+Chain length: 1
+Latest block hash: 50ee29db4efd3a08099909afe388b41ac17947075b38830541e4892ec832911f
+
+Node is ready!
+Use the API endpoints to interact with the blockchain.
+
+Uncaught Exception: Error: listen EADDRINUSE: address already in use :::6002
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at new WebSocketServer (/Users/varun/Downloads/Blockchain Implementation/naivechain/node_modules/ws/lib/websocket-server.js:102:20)
+    at P2PServer.listen (/Users/varun/Downloads/Blockchain Implementation/naivechain/p2p.js:18:19)
+    at main (/Users/varun/Downloads/Blockchain Implementation/naivechain/index.js:24:13)
+    at Object.<anonymous> (/Users/varun/Downloads/Blockchain Implementation/naivechain/index.js:51:1)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Object..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 6002
+}

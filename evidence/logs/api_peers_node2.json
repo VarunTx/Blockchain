@@ -1,0 +1,16 @@
+{
+    "success": true,
+    "peers": [
+        {
+            "id": 0,
+            "readyState": "connected",
+            "url": "ws://localhost:6000/"
+        },
+        {
+            "id": 1,
+            "readyState": "connected",
+            "url": "ws://localhost:6001/"
+        }
+    ],
+    "count": 2
+}

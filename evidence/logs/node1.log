@@ -1,0 +1,34 @@
+==================================================
+NaiveChain Node Starting...
+==================================================
+HTTP Port: 3001
+P2P Port: 6001
+Initial Peers: None
+==================================================
+Blockchain initialized with genesis block
+P2P Server listening on port 6001
+
+Initial Chain Status:
+Chain length: 1
+Latest block hash: 917d56cbcef7a3b25f2d2cd0805daa4524b02424df9fd38cf80d923543558729
+
+Node is ready!
+Use the API endpoints to interact with the blockchain.
+
+HTTP Server listening on port 3001
+API available at http://localhost:3001
+2025-11-17T03:48:23.014Z - GET /
+2025-11-17T03:48:23.049Z - GET /blocks
+2025-11-17T03:48:23.077Z - POST /mineBlock
+Mining new block with data: "Demonstration Block 1"
+New peer connected. Total peers: 1
+Replacing current chain with new chain
+Chain replaced with longer valid chain
+Received chain is not longer than current chain. Ignoring.
+2025-11-17T03:48:28.181Z - GET /peers
+2025-11-17T03:48:30.260Z - GET /blocks
+New block received and added to chain
+Received chain is not longer than current chain. Ignoring.
+Received chain is not longer than current chain. Ignoring.
+2025-11-17T03:48:32.365Z - GET /blocks
+2025-11-17T03:48:32.424Z - GET /blocks

@@ -1,0 +1,14 @@
+{
+    "success": true,
+    "chain": [
+        {
+            "index": 0,
+            "previousHash": "0",
+            "timestamp": 1763351300053,
+            "data": "Genesis Block",
+            "nonce": 0,
+            "hash": "917d56cbcef7a3b25f2d2cd0805daa4524b02424df9fd38cf80d923543558729"
+        }
+    ],
+    "length": 1
+}
